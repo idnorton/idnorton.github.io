@@ -14,7 +14,7 @@ But this is a hackspace blog post, so clearly that’d be a bit too straight for
 
 That’s heading more in the right direction. That’s a pretty nice design as a starting point. I ended up having to tweak the design to account for a slightly different diameter pipe fitting (mainly because I forgot to measure it before going to the hackspace and guessed wrong). But neat trick if you happen to do this, cut another one the right size and then when it’s finished very carefully lift it out of the cutter without moving the board you cut it out of, now drop your badly sized one in the hole and re-cut. Obviously that only works if it’s too small, or you have a magic laser that glues bits back on… no, wait, that’s a 3d printer.
 
-So our [Blast Gate Mark 1](https://github.com/idnorton/hardware-designs/blob/master/blast-gate/blast-gate.scad) is available over on GitHub which looks a bit like this:
+So our [Blast Gate Mark 1](https://github.com/idnorton/hardware-designs/blob/main/blast-gate/blast-gate.scad) is available over on GitHub which looks a bit like this:
 
 ![Blast gate design OpenSCAD output](/assets/2017-03-15/blast-gate-mk1-300x215.png)
 
